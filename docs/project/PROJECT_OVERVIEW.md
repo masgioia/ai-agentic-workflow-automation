@@ -4,7 +4,7 @@
 
 Build a practical, modular solution to automate business processes using workflows and AI agents where they provide measurable value.
 
-The project is also a hands-on learning journey in software development, Git, GitHub, and AI automation.
+The project is also a hands-on learning journey in software development, Git, GitHub, and AI automation, currently anchored on **MVP-0: AI-Powered Market Intelligence** (AI adoption in Italy + EU AI Act / DORA regulatory tracking).
 
 ## Core Principles
 
@@ -17,19 +17,29 @@ The project is also a hands-on learning journey in software development, Git, Gi
 
 ## Constraints
 
-- **Cloud-first:** prefer cloud-based tools and infrastructure.
-- **Zero-cost target:** use free services and plans; paid components require explicit approval.
+- **Cloud-first & browser-only:** prefer cloud-based tools and infrastructure without local daemon dependencies.
+- **Zero-cost target (€0):** use free services and plans; paid components require explicit approval.
 - **Minimal local footprint:** avoid unnecessary installations and background processes.
 - **MacBook preservation:** prioritize system stability and performance.
 
-## Scope
+## Scope (MVP-0)
 
-Business process automation, workflow orchestration, AI agent integration, monitoring, testing, and documentation.
+- Verifiable RAG workflow with chunking and citations over public Italian AI adoption and AI Act / DORA sources.
+- Evaluation of AI output reliability against human review.
+- Explicit detection and separation of source conflicts without automatic reconciliation.
+- Clear separation between operational logs and the public-facing Notion showcase.
 
-## Success
+### Out of Scope (MVP-0)
+- Training or fine-tuning custom ML models.
+- Autonomous publishing without `publish_gate` approval.
+- Processing private, proprietary, or unverified-license data.
 
-Deliver working automations that demonstrate measurable business value while remaining reliable, maintainable, and within the project's constraints.
+## Success Criteria (MVP-0)
 
-## Governance
+- 10–15 structured claims traced back to immutable source snapshots.
+- At least 3 documented source conflicts (`metric`, `interpretive`, or `temporal`).
+- Measured evaluation deltas between AI-generated outputs and human review.
 
-GitHub is the single source of truth for project code, documentation, requirements, and decisions.
+## Source of Truth
+
+GitHub is the single source of truth for schemas, governance rules, documentation, and architectural decisions. Neon stores operational runtime state; Notion displays only approved public snapshots and exports.
